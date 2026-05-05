@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OTooleNeil.Capstone.Stubs/OTooleNeil.Capstone.Stubs.vcxproj" Id="e67286d1-57c0-4c85-942d-c80323b651b5" />
+</Solution>
